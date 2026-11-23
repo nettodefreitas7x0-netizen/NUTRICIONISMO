@@ -659,6 +659,24 @@ border-radius: 30px ;
  
 }
 
+body.dark-mode .sobre,
+body.dark-mode .servicos,
+body.dark-mode .contato,
+body.dark-mode .blog,
+body.dark-mode .destaques,
+body.dark-mode .beneficios,
+body.dark-mode .faq{
+    background-color: #161616;
+    background-image:
+        radial-gradient(
+            ellipse 75% 440px at 50% 0%,
+            rgba(162, 0, 255, 0.28) 0%,
+            rgba(109, 40, 140, 0.14) 48%,
+            rgba(22, 22, 22, 0) 80%
+        );
+    background-repeat: no-repeat;
+}
+
 
 
 .sobre-content {
