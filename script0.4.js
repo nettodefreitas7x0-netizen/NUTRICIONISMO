@@ -381,7 +381,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const isDark = document.body.classList.contains('dark-mode');
 
             // Atualiza o ícone do botão
-            themeIcon.textContent = isDark ? '' : '';
+        
 
             // Salva no localStorage
             localStorage.setItem('theme', isDark ? 'dark' : 'light');
