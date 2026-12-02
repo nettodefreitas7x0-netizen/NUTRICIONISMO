@@ -1812,8 +1812,11 @@ h2,h3{
       background-position: center;
       background-repeat: no-repeat;
       background-size: contain;
+
    
 }
+
+
 
 .theme-toggle-btn:hover {
     transform: scale(1.1);
@@ -2412,6 +2415,11 @@ left: 0px;
     .galeria-item-large {
         grid-column: span 1;
         grid-row: span 1;
+    }
+
+    .theme-toggle-btn{
+        width: 4rem;
+        height: 4rem;
     }
       
    
