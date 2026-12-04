@@ -1675,6 +1675,7 @@ body.dark-mode .hero-overlay {
 
 body.dark-mode .header-content {
     background-color: black;
+    transition: none;
   
 }
 
@@ -1682,6 +1683,7 @@ body.dark-mode .header-content {
 
 body.dark-mode .header {
     background-color: black;
+    transition: none;
 
  .logo-name{
     color: var(--cor-primaria)
@@ -1698,6 +1700,9 @@ body.dark-mode .destaque-number {
 
 body.dark-mode .hero .badge-text {
    color: #FFFFFF;
+}
+body.dark-mode .nav-list {
+    background-color: black;
 }
 
 @media (max-width:1159px) {
