@@ -1675,7 +1675,10 @@ body.dark-mode .hero-overlay {
 
 body.dark-mode .header-content {
     background-color: black;
+  
 }
+
+
 
 body.dark-mode .header {
     background-color: black;
@@ -1702,6 +1705,8 @@ body.dark-mode .hero .badge-text {
     background-color: transparent;
    
     box-shadow: none;
+  
+     
 }
 }
 
@@ -1712,9 +1717,7 @@ body.dark-mode .hero {
 }
 
 
-body.dark-mode .nav-list {
-    background-color: black;
-}
+
 
 body.dark-mode .footer-cool {
      background-color: #161616;
@@ -1789,7 +1792,7 @@ h2,h3{
     top: 100px; /* Fica logo abaixo do header fixo */
     right: 20px;
     z-index: 98;
-   background-color: rgba(37, 0, 46, 0.966);
+   background-color: rgba(60, 0, 75, 0.822);
     color: #ffffff;
     width: 45px;
     height: 45px;
@@ -1799,47 +1802,65 @@ h2,h3{
     justify-content: center;
     font-size: 1.3rem;
    
-     transition: var(--transicao);
+    
     cursor: pointer;
 
      
-     border: solid 2px  rgba(81, 0, 99, 0.966);
+     border: solid 2px  rgba(32, 0, 39, 0.966);
      width: 4.5rem;
      height: 4.5rem;
     
   
-          background-image: url(assets/lua.png);
+          background-image: url(assets/sol.png);
       background-position: center;
       background-repeat: no-repeat;
-      background-size: contain;
+      background-size: 40px;
 
    
 }
 
 
 
-.theme-toggle-btn:hover {
-    transform: scale(1.1);
-        box-shadow: 0 0 5px 5px rgb(27, 0, 34);
-         
+.theme-toggle-btn:active {
+  
+        box-shadow: 0 0 8px 8px rgb(93, 95, 39);
+        background-color: rgb(93, 95, 39);
+        border-color:rgb(93, 95, 39) ;
 
-     transition: var(--transicao);
+  
    
    
 }
 
 body.dark-mode .theme-toggle-btn {
 
-      background-image: url(assets/sol.png);
+      background-image: url(assets/lua.png);
       background-position: center;
       background-repeat: no-repeat;
-      background-size: contain;
+      background-size: 40px;
+      
      
 }
 
-body.dark-mode .theme-toggle-btn:hover {
-   box-shadow: 0 0 5px 5px rgb(27, 0, 34);
+body.dark-mode .theme-toggle-btn:active {
+   box-shadow: 0 0 5px 5px rgb(39, 41, 68);
+   background-color:rgb(39, 41, 68);
+   border-color:rgb(39, 41, 68);
+
+
        
+}
+
+button,
+a,
+[role="button"] {
+  /* Remove o flash azul ao tocar no mobile */
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus {
+  /* Remove a borda padrão de foco */
+  outline: none;
 }
 
 
